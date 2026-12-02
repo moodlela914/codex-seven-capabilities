@@ -1,0 +1,19 @@
+# 版本紀錄與還原方式
+
+## 優化前備份：2026-12-03
+
+- Git 標記：`backup-before-optimization-20261203`
+- 對應提交：`a322ce1d518f604e3628eee19bde320734f1c57e`
+- 內容：56 頁版本，含 dot 教學附錄與尾頁。
+- 修改前的本機完整離線 ZIP：工作資料夾上層的「Codex七大能力教學簡報-優化前-20261203.zip」。
+- GitHub 封存下載：https://github.com/moodlela914/codex-seven-capabilities/archive/refs/tags/backup-before-optimization-20261203.zip
+
+## 2026-12-03 操作與教學優化
+
+修正方向鍵與複製狀態；改善手機工具列、目錄分組、圖片延遲載入與七項練習驗收提示。保留第 25 頁指定指令及既有頁序。
+
+## 還原方法
+
+先備份或提交目前尚未保存的變更。查看舊版可以直接下載上述 GitHub 封存或使用本機離線 ZIP，不會改動目前網站。
+
+若要讓 GitHub Pages 公開網站回到舊版，請明確要求「將網站回復到 backup-before-optimization-20261203」。操作者應先確認現有未提交變更，再以新提交還原標記對應的網站檔案，推送 main 並確認 Pages 建置；不需要強制推送或刪除後續歷史。
