@@ -12,6 +12,14 @@
 
 修正方向鍵與複製狀態；改善手機工具列、目錄分組、圖片延遲載入與七項練習驗收提示。保留第 25 頁指定指令及既有頁序。
 
+## 2026-12-03 加入講者介紹前的備份
+
+- Git 標記：`backup-before-presenter-20261203`
+- 對應提交：`f2d94df304a7cacb1f4772bb81c2a56a3b41a1b8`
+- 完整封存：https://github.com/moodlela914/codex-seven-capabilities/archive/refs/tags/backup-before-presenter-20261203.zip
+- 本機離線 ZIP：工作資料夾上層「Codex七大能力教學簡報-講者頁前-20261203.zip」。
+- 本次在第 2 頁加入使用者指定的 Canva 講者介紹，調整後續頁碼與目錄；縮放翻飛比照指定參考簡報的 Reveal.js Zoom 動畫（800 ms、ease、0.2 倍至 16 倍）。
+
 ## 還原方法
 
 先備份或提交目前尚未保存的變更。查看舊版可以直接下載上述 GitHub 封存或使用本機離線 ZIP，不會改動目前網站。
