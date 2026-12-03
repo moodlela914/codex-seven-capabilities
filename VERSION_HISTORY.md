@@ -24,6 +24,13 @@
 
 第 42 頁補上「② 記憶」，七項能力的編號完整；「⑦ 排程」改以卡片呈現。
 
+## 2026-12-04 七大能力示意圖一致性修正
+
+- 修改前 Git 標記：`backup-before-image-alignment-20261204`
+- 對應提交：`7643a630680a3b4ac6c07e8e7d0462b1a3dcb476`
+- 原版下載：https://github.com/moodlela914/codex-seven-capabilities/archive/refs/tags/backup-before-image-alignment-20261204.zip
+- 第 7 頁示意圖調整為國小高年級、40 分鐘；第 19 頁改成確認教室無人後再關燈，插圖不含文字。
+
 ## 還原方法
 
 先備份或提交目前尚未保存的變更。查看舊版可以直接下載上述 GitHub 封存或使用本機離線 ZIP，不會改動目前網站。
